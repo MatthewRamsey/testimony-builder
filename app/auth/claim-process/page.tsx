@@ -73,7 +73,7 @@ function ClaimProcessContent() {
       <div className="w-full max-w-md space-y-8 text-center">
         {status === 'processing' && (
           <>
-            <div className="animate-spin rounded-full h-16 w-16 border-b-4 border-indigo-600 mx-auto"></div>
+            <div className="animate-spin rounded-full h-16 w-16 border-b-4 border-blue-600 mx-auto"></div>
             <h2 className="text-2xl font-bold text-gray-900 mt-6">
               Claiming Your Testimony...
             </h2>
@@ -126,7 +126,7 @@ export default function ClaimProcessPage() {
   return (
     <Suspense fallback={
       <div className="flex min-h-screen items-center justify-center">
-        <div className="animate-spin rounded-full h-16 w-16 border-b-4 border-indigo-600"></div>
+        <div className="animate-spin rounded-full h-16 w-16 border-b-4 border-blue-600"></div>
       </div>
     }>
       <ClaimProcessContent />

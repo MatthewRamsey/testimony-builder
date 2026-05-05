@@ -127,7 +127,7 @@ export function ShareContent({ token }: ShareContentProps) {
     return (
       <div className="min-h-screen bg-gray-50 flex items-center justify-center">
         <div className="text-center">
-          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-indigo-600 mx-auto mb-4"></div>
+          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-600 mx-auto mb-4"></div>
           <p className="text-gray-600">Loading testimony...</p>
         </div>
       </div>
@@ -143,7 +143,7 @@ export function ShareContent({ token }: ShareContentProps) {
           </h2>
           <Link
             href="/"
-            className="text-indigo-600 hover:text-indigo-800 font-semibold"
+            className="text-blue-600 hover:text-blue-800 font-semibold"
           >
             Go to Homepage
           </Link>
@@ -161,7 +161,7 @@ export function ShareContent({ token }: ShareContentProps) {
 
         {/* Hero Section with Claim CTA (Anonymous Users Only) */}
         {data.isAnonymous && (
-          <div className="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white rounded-xl shadow-2xl p-8 mb-8 relative overflow-hidden">
+          <div className="bg-gradient-to-r from-blue-600 via-cyan-600 to-sky-600 text-white rounded-xl shadow-2xl p-8 mb-8 relative overflow-hidden">
             {/* Background Pattern */}
             <div className="absolute inset-0 opacity-10">
               <div className="absolute inset-0" style={{
@@ -187,13 +187,13 @@ export function ShareContent({ token }: ShareContentProps) {
                   required
                   value={claimEmail}
                   onChange={(event) => setClaimEmail(event.target.value)}
-                  className="w-full rounded-lg border border-white/40 bg-white/90 px-4 py-3 text-sm text-indigo-900 placeholder-indigo-400 focus:outline-none focus:ring-2 focus:ring-white"
+                  className="w-full rounded-lg border border-white/40 bg-white/90 px-4 py-3 text-sm text-blue-900 placeholder-blue-400 focus:outline-none focus:ring-2 focus:ring-white"
                   placeholder="Enter your email to claim this testimony"
                 />
                 <button
                   type="submit"
                   disabled={claimSending}
-                  className="rounded-lg bg-white px-6 py-3 text-sm font-bold text-indigo-600 shadow-lg transition-all hover:bg-indigo-50 disabled:cursor-not-allowed disabled:opacity-70"
+                  className="rounded-lg bg-white px-6 py-3 text-sm font-bold text-blue-600 shadow-lg transition-all hover:bg-blue-50 disabled:cursor-not-allowed disabled:opacity-70"
                 >
                   {claimSending ? 'Saving...' : 'Save Testimony'}
                 </button>
@@ -205,7 +205,7 @@ export function ShareContent({ token }: ShareContentProps) {
                 </div>
               )}
               {claimSent && (
-                <div className="mx-auto mb-4 max-w-xl rounded-lg bg-white/90 px-4 py-3 text-sm text-indigo-700">
+                <div className="mx-auto mb-4 max-w-xl rounded-lg bg-white/90 px-4 py-3 text-sm text-blue-700">
                   Email saved. When you sign in later, we will link this testimony to your account.
                 </div>
               )}
@@ -213,7 +213,7 @@ export function ShareContent({ token }: ShareContentProps) {
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-6">
                 <button
                   onClick={handleCopyLink}
-                  className="bg-indigo-500 bg-opacity-30 backdrop-blur text-white px-8 py-4 rounded-lg font-semibold hover:bg-opacity-40 transition-all border border-white border-opacity-30"
+                  className="bg-blue-500 bg-opacity-30 backdrop-blur text-white px-8 py-4 rounded-lg font-semibold hover:bg-opacity-40 transition-all border border-white border-opacity-30"
                 >
                   {linkCopied ? (
                     <>
@@ -233,7 +233,7 @@ export function ShareContent({ token }: ShareContentProps) {
                 </button>
               </div>
 
-              <p className="text-sm text-indigo-100">
+              <p className="text-sm text-blue-100">
                 Free account. Takes 30 seconds. No credit card required.
               </p>
             </div>
@@ -290,8 +290,8 @@ export function ShareContent({ token }: ShareContentProps) {
         {data.isAnonymous && (
           <div className="grid md:grid-cols-3 gap-6">
             <div className="bg-white rounded-lg shadow p-6 text-center">
-              <div className="bg-indigo-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
-                <svg className="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <div className="bg-blue-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                <svg className="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                 </svg>
               </div>
@@ -302,8 +302,8 @@ export function ShareContent({ token }: ShareContentProps) {
             </div>
 
             <div className="bg-white rounded-lg shadow p-6 text-center">
-              <div className="bg-purple-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
-                <svg className="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <div className="bg-cyan-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                <svg className="w-8 h-8 text-cyan-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 10l4.553-2.276a1 1 0 010 4.552L15 10zM4 6h8a2 2 0 012 2v8a2 2 0 01-2 2H4a2 2 0 01-2-2V8a2 2 0 012-2z" />
                 </svg>
               </div>

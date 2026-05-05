@@ -132,7 +132,7 @@ export function FrameworkDetailsModal({ isOpen, framework, onClose }: FrameworkD
               <ul className="space-y-2">
                 {framework.useCases.map((useCase, index) => (
                   <li key={index} className="flex items-start">
-                    <svg className="w-5 h-5 text-indigo-500 mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <svg className="w-5 h-5 text-blue-500 mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
                       <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
                     </svg>
                     <span className="text-gray-700">{useCase}</span>
@@ -146,11 +146,11 @@ export function FrameworkDetailsModal({ isOpen, framework, onClose }: FrameworkD
               <h3 className="text-xl font-semibold text-gray-900 mb-3">
                 Questions to guide your writing
               </h3>
-              <div className="bg-indigo-50 border border-indigo-200 rounded-lg p-4">
+              <div className="bg-blue-50 border border-blue-200 rounded-lg p-4">
                 <ul className="space-y-2">
                   {framework.sampleQuestions.map((question, index) => (
                     <li key={index} className="flex items-start text-gray-700">
-                      <span className="text-indigo-600 mr-2 font-semibold">{index + 1}.</span>
+                      <span className="text-blue-600 mr-2 font-semibold">{index + 1}.</span>
                       <span>{question}</span>
                     </li>
                   ))}
@@ -178,7 +178,7 @@ export function FrameworkDetailsModal({ isOpen, framework, onClose }: FrameworkD
               </button>
               <button
                 onClick={handleUseFramework}
-                className="flex-1 rounded-md bg-gradient-to-r from-indigo-600 to-purple-600 px-6 py-3 text-sm font-semibold text-white hover:from-indigo-700 hover:to-purple-700 transition-all shadow-lg hover:shadow-xl"
+                className="flex-1 rounded-md bg-gradient-to-r from-blue-600 to-cyan-600 px-6 py-3 text-sm font-semibold text-white hover:from-blue-700 hover:to-cyan-700 transition-all shadow-lg hover:shadow-xl"
               >
                 Use This Framework
               </button>

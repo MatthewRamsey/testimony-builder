@@ -188,7 +188,7 @@ export function ShareButtons({
       {/* Copy Link Button */}
       <button
         onClick={handleCopyLink}
-        className={`${sizes.button} ${copied ? 'bg-green-600 hover:bg-green-700' : 'bg-indigo-600 hover:bg-indigo-700'} text-white rounded-lg transition-colors flex items-center ${sizes.gap}`}
+        className={`${sizes.button} ${copied ? 'bg-green-600 hover:bg-green-700' : 'bg-blue-600 hover:bg-blue-700'} text-white rounded-lg transition-colors flex items-center ${sizes.gap}`}
         title={copied ? 'Copied!' : 'Copy link'}
         aria-label={copied ? 'Link copied' : 'Copy link'}
       >

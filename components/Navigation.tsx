@@ -71,9 +71,9 @@ export function Navigation() {
               className="group flex flex-col items-center gap-1 px-2 py-2 sm:flex-row sm:gap-2"
             >
               <span id="nav-pen-icon" className="inline-flex">
-                <PenNibIcon className="w-7 h-7 text-indigo-600 group-hover:text-indigo-700 transition-colors" />
+                <PenNibIcon className="w-7 h-7 text-blue-600 group-hover:text-blue-700 transition-colors" />
               </span>
-              <span className="text-center text-xl font-bold bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent sm:text-left">
+              <span className="text-center text-xl font-bold bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent sm:text-left">
                 Testimony Pro
               </span>
             </Link>
@@ -82,7 +82,7 @@ export function Navigation() {
                 href="/gallery"
                 className={`inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium ${
                   isActive('/gallery')
-                    ? 'border-indigo-500 text-gray-900'
+                    ? 'border-blue-500 text-gray-900'
                     : 'border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300'
                 }`}
               >
@@ -92,7 +92,7 @@ export function Navigation() {
                 href="/create/choose-framework"
                 className={`inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium ${
                   isActive('/create') || isActive('/create/choose-framework')
-                    ? 'border-indigo-500 text-gray-900'
+                    ? 'border-blue-500 text-gray-900'
                     : 'border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300'
                 }`}
               >
@@ -103,7 +103,7 @@ export function Navigation() {
                   href="/dashboard"
                   className={`inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium ${
                     isActive('/dashboard')
-                      ? 'border-indigo-500 text-gray-900'
+                      ? 'border-blue-500 text-gray-900'
                       : 'border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300'
                   }`}
                 >
@@ -117,7 +117,7 @@ export function Navigation() {
               <div className="flex items-center space-x-4">
                 <Link
                   href="/login"
-                  className="px-4 py-2 text-sm font-medium text-indigo-600 hover:text-indigo-500 border border-indigo-600 rounded-md hover:bg-indigo-50 transition-colors"
+                  className="px-4 py-2 text-sm font-medium text-blue-600 hover:text-blue-500 border border-blue-600 rounded-md hover:bg-blue-50 transition-colors"
                 >
                   Sign In
                 </Link>
@@ -128,14 +128,14 @@ export function Navigation() {
               isCreateRoute || isSaveIntentRoute || isShareRoute || isLoginRoute || isGalleryRoute ? null : isHomeRoute ? (
                 <Link
                   href="/login"
-                  className="px-4 py-2 text-sm font-medium text-indigo-600 hover:text-indigo-500 border border-indigo-600 rounded-md hover:bg-indigo-50 transition-colors"
+                  className="px-4 py-2 text-sm font-medium text-blue-600 hover:text-blue-500 border border-blue-600 rounded-md hover:bg-blue-50 transition-colors"
                 >
                   Sign In
                 </Link>
               ) : (
                 <Link
                   href="/login?intent=save_testimony"
-                  className="px-4 py-2 text-sm font-bold text-white bg-gradient-to-r from-indigo-600 to-purple-600 rounded-lg hover:from-indigo-700 hover:to-purple-700 shadow-md hover:shadow-lg transition-all"
+                  className="px-4 py-2 text-sm font-bold text-white bg-gradient-to-r from-blue-600 to-cyan-600 rounded-lg hover:from-blue-700 hover:to-cyan-700 shadow-md hover:shadow-lg transition-all"
                 >
                   Sign Up to Save
                 </Link>
@@ -156,7 +156,7 @@ export function Navigation() {
               // No user: Show Sign In
               <Link
                 href="/login"
-                className="px-4 py-2 text-sm font-medium text-indigo-600 hover:text-indigo-500 border border-indigo-600 rounded-md hover:bg-indigo-50 transition-colors"
+                className="px-4 py-2 text-sm font-medium text-blue-600 hover:text-blue-500 border border-blue-600 rounded-md hover:bg-blue-50 transition-colors"
               >
                 Sign In
               </Link>

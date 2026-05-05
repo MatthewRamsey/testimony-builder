@@ -73,7 +73,7 @@ export default function DashboardPage() {
           <h1 className="text-3xl font-bold text-gray-900">My Testimonies</h1>
           <Link
             href="/create/choose-framework"
-            className="inline-flex items-center gap-2 rounded-md bg-indigo-600 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500"
+            className="inline-flex items-center gap-2 rounded-md bg-blue-600 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-blue-500"
           >
             <PenNibIcon className="w-4 h-4" />
             Create New Testimony
@@ -91,7 +91,7 @@ export default function DashboardPage() {
             <p className="text-gray-600 mb-4">You haven&apos;t created any testimonies yet.</p>
             <Link
               href="/create/choose-framework"
-              className="inline-flex items-center gap-2 rounded-md bg-indigo-600 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500"
+              className="inline-flex items-center gap-2 rounded-md bg-blue-600 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-blue-500"
             >
               <PenNibIcon className="w-4 h-4" />
               Create Your First Testimony
@@ -106,7 +106,7 @@ export default function DashboardPage() {
                     {testimony.title}
                   </h3>
                   {testimony.is_public && (
-                    <span className="inline-flex items-center rounded-full bg-indigo-100 px-2.5 py-0.5 text-xs font-medium text-indigo-800">
+                    <span className="inline-flex items-center rounded-full bg-blue-100 px-2.5 py-0.5 text-xs font-medium text-blue-800">
                       <svg className="w-3 h-3 mr-1" fill="currentColor" viewBox="0 0 20 20">
                         <path d="M10 12a2 2 0 100-4 2 2 0 000 4z" />
                         <path fillRule="evenodd" d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z" clipRule="evenodd" />
@@ -121,7 +121,7 @@ export default function DashboardPage() {
                 <div className="flex gap-2">
                   <Link
                     href={`/edit/${testimony.id}`}
-                    className="flex-1 text-center rounded-md bg-indigo-600 px-3 py-2 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500"
+                    className="flex-1 text-center rounded-md bg-blue-600 px-3 py-2 text-sm font-semibold text-white shadow-sm hover:bg-blue-500"
                   >
                     Edit
                   </Link>

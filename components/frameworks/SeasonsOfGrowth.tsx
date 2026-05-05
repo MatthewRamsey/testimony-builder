@@ -39,7 +39,7 @@ export function SeasonsOfGrowth({ value, onChange }: SeasonsOfGrowthProps) {
         <button
           type="button"
           onClick={handleAddSeason}
-          className="rounded-md bg-indigo-600 px-3 py-2 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
+          className="rounded-md bg-blue-600 px-3 py-2 text-sm font-semibold text-white shadow-sm hover:bg-blue-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
         >
           Add Season
         </button>
@@ -72,7 +72,7 @@ export function SeasonsOfGrowth({ value, onChange }: SeasonsOfGrowthProps) {
               type="text"
               value={season.season}
               onChange={(e) => handleSeasonChange(index, 'season', e.target.value)}
-              className="w-full rounded-md border border-gray-300 bg-white px-3 py-2 text-gray-900 placeholder-gray-500 focus:border-indigo-500 focus:outline-none focus:ring-indigo-500 sm:text-sm"
+              className="w-full rounded-md border border-gray-300 bg-white px-3 py-2 text-gray-900 placeholder-gray-500 focus:border-blue-500 focus:outline-none focus:ring-blue-500 sm:text-sm"
               placeholder="e.g., College Years, Early Career, etc."
             />
           </div>
@@ -85,7 +85,7 @@ export function SeasonsOfGrowth({ value, onChange }: SeasonsOfGrowthProps) {
               rows={3}
               value={season.challenges}
               onChange={(e) => handleSeasonChange(index, 'challenges', e.target.value)}
-              className="w-full rounded-md border border-gray-300 bg-white px-3 py-2 text-gray-900 placeholder-gray-500 focus:border-indigo-500 focus:outline-none focus:ring-indigo-500 sm:text-sm"
+              className="w-full rounded-md border border-gray-300 bg-white px-3 py-2 text-gray-900 placeholder-gray-500 focus:border-blue-500 focus:outline-none focus:ring-blue-500 sm:text-sm"
               placeholder="What challenges did you face during this season?"
             />
           </div>
@@ -98,7 +98,7 @@ export function SeasonsOfGrowth({ value, onChange }: SeasonsOfGrowthProps) {
               rows={3}
               value={season.growth}
               onChange={(e) => handleSeasonChange(index, 'growth', e.target.value)}
-              className="w-full rounded-md border border-gray-300 bg-white px-3 py-2 text-gray-900 placeholder-gray-500 focus:border-indigo-500 focus:outline-none focus:ring-indigo-500 sm:text-sm"
+              className="w-full rounded-md border border-gray-300 bg-white px-3 py-2 text-gray-900 placeholder-gray-500 focus:border-blue-500 focus:outline-none focus:ring-blue-500 sm:text-sm"
               placeholder="How did you grow during this season?"
             />
           </div>
@@ -111,7 +111,7 @@ export function SeasonsOfGrowth({ value, onChange }: SeasonsOfGrowthProps) {
               rows={3}
               value={season.lessons}
               onChange={(e) => handleSeasonChange(index, 'lessons', e.target.value)}
-              className="w-full rounded-md border border-gray-300 bg-white px-3 py-2 text-gray-900 placeholder-gray-500 focus:border-indigo-500 focus:outline-none focus:ring-indigo-500 sm:text-sm"
+              className="w-full rounded-md border border-gray-300 bg-white px-3 py-2 text-gray-900 placeholder-gray-500 focus:border-blue-500 focus:outline-none focus:ring-blue-500 sm:text-sm"
               placeholder="What lessons did you learn?"
             />
           </div>

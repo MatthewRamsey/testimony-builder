@@ -34,7 +34,7 @@ export function TestimonyPreview({ testimony }: TestimonyPreviewProps) {
         return (
           <div className="space-y-6">
             {timelineContent.milestones?.map((milestone: any, index: number) => (
-              <div key={index} className="border-l-4 border-indigo-600 pl-6 py-4">
+              <div key={index} className="border-l-4 border-blue-600 pl-6 py-4">
                 <h3 className="text-lg font-semibold text-gray-900 mb-2">
                   {milestone.age || `Milestone ${index + 1}`}
                 </h3>

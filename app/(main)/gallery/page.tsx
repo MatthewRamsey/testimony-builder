@@ -100,7 +100,7 @@ export default function GalleryPage() {
               onClick={() => setSelectedFramework('all')}
               className={`px-4 py-2 rounded-full text-sm font-medium transition-colors ${
                 selectedFramework === 'all'
-                  ? 'bg-indigo-600 text-white'
+                  ? 'bg-blue-600 text-white'
                   : 'bg-white text-gray-700 border border-gray-300 hover:bg-gray-50'
               }`}
             >
@@ -112,7 +112,7 @@ export default function GalleryPage() {
                 onClick={() => setSelectedFramework(framework.id)}
                 className={`px-4 py-2 rounded-full text-sm font-medium transition-colors ${
                   selectedFramework === framework.id
-                    ? 'bg-indigo-600 text-white'
+                    ? 'bg-blue-600 text-white'
                     : 'bg-white text-gray-700 border border-gray-300 hover:bg-gray-50'
                 }`}
               >
@@ -157,7 +157,7 @@ export default function GalleryPage() {
                   </div>
                   
                   <div className="mb-3">
-                    <span className="inline-flex items-center rounded-full bg-indigo-100 px-2 py-0.5 text-xs font-medium text-indigo-800">
+                    <span className="inline-flex items-center rounded-full bg-blue-100 px-2 py-0.5 text-xs font-medium text-blue-800">
                       {getFrameworkName(entry.testimony.framework_type)}
                     </span>
                   </div>
@@ -171,7 +171,7 @@ export default function GalleryPage() {
                   </p>
 
                   <div className="mt-auto pt-3 border-t border-gray-100">
-                    <span className="text-xs font-medium text-indigo-600 hover:text-indigo-800">
+                    <span className="text-xs font-medium text-blue-600 hover:text-blue-800">
                       Read More →
                     </span>
                   </div>

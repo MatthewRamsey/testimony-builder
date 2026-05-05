@@ -89,7 +89,7 @@ export default function PreviewTestimonyPage() {
           <p className="text-gray-600 mb-4">{error || 'Testimony not found'}</p>
           <Link
             href="/dashboard"
-            className="text-indigo-600 hover:text-indigo-800"
+            className="text-blue-600 hover:text-blue-800"
           >
             Back to Dashboard
           </Link>
@@ -107,7 +107,7 @@ export default function PreviewTestimonyPage() {
             <div className="flex gap-2">
               <Link
                 href={`/edit/${id}`}
-                className="rounded-md bg-indigo-600 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500"
+                className="rounded-md bg-blue-600 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-blue-500"
               >
                 Edit
               </Link>
